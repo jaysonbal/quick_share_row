@@ -1,3 +1,12 @@
+## 0.2.0
+
+- Imports `package:material_ui/material_ui.dart` instead of the deprecated
+  `package:flutter/material.dart` (deprecated in Flutter 3.50). Adds a
+  `material_ui` dependency, so this release needs a Flutter version that
+  can resolve `material_ui`; older Flutter versions keep resolving 0.1.7.
+  No API changes - `ShareChannel`, `ShareIcon`, `ShareButtonsRow` and
+  `showShareMenu` only expose `Color`, `IconData` and `Widget`.
+
 ## 0.1.7
 
 - Hero banner image redesigned

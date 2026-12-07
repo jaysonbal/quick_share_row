@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Which sharing mechanism a [ShareChannel] triggers. Kept separate from
 /// [ShareChannel] itself so [ShareUtils.share] can switch on it without

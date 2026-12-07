@@ -2,7 +2,7 @@ name: quick_share_row
 description: >-
   Ready-made per-channel share row (WhatsApp, SMS, Facebook, Email, system
   sheet) plus a long-press popup for Flutter, no deep-link wiring.
-version: 0.1.7
+version: 0.2.0
 homepage: https://www.azarrapps.com/our-products/quick-share-row
 repository: https://github.com/jaysonbal/quick_share_row
 
@@ -31,6 +31,9 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  # Flutter 3.50 deprecates package:flutter/material.dart in favour of
+  # this standalone package; only Icons, Colors and showMenu come from it.
+  material_ui: ^1.0.0
   share_plus: '>=11.0.0 <14.0.0'
   url_launcher: '>=6.1.0 <7.0.0'
 

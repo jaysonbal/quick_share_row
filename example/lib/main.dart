@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:quick_share_row/quick_share_row.dart';
 
 void main() => runApp(const ExampleApp());
@@ -8,9 +8,9 @@ class ExampleApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return const MaterialApp(
       title: 'quick_share_row example',
-      home: const ExampleHome(),
+      home: ExampleHome(),
     );
   }
 }
